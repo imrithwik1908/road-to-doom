@@ -1,0 +1,36 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.env
+
+# intro audio is supplied locally, never committed
+public/audio/*
+!public/audio/README.md
+# CC BY 4.0 tracks (credited in the footer) may be committed:
+!public/audio/avengers-overture.mp3
+!public/audio/doom-music.mp3
+.env.local
+.env.*.local
+test-results
+playwright-report
